@@ -64,8 +64,8 @@
   "proj_fe_4_title": "Dev Coach",
   "proj_fe_4_desc": "Proyecto en equipo (3 personas) para aprender construyendo: genera ideas de proyecto según tu stack y nivel, con guías paso a paso, tareas, pistas y soluciones. Frontend en React, TypeScript, Zustand y TanStack Query; API en Express con Prisma, Zod y PostgreSQL.",
 
-  "proj_fe_5_title": "Crece y Elige",
-  "proj_fe_5_desc": "Guías y comparativas de productos para bebé, hecho en Astro con islas Preact solo donde hay interacción (comparador y filtros). En desarrollo: las valoraciones aún son provisionales.",
+  "proj_fe_8_title": "CuálCompro",
+  "proj_fe_8_desc": "Comparador de productos de tecnología para Colombia: catálogo con filtros, comparación lado a lado, guías de compra y enlaces de afiliado de Mercado Libre. Hecho con Next.js, React y TypeScript, con pruebas automatizadas en Vitest y Testing Library.",
 
   "proj_fe_6_title": "Fixtri",
   "proj_fe_6_desc": "SaaS multi-tenant para talleres de reparación de celulares, computadores y consolas: órdenes, seguimiento por QR, técnicos, inventario y facturación. API en Java + Spring Boot con arquitectura hexagonal (puertos y adaptadores) y PostgreSQL, suscripciones con cobro recurrente vía Wompi, frontend en React y landing en Astro animada con GSAP. Desarrollé tanto el frontend como el backend.",
