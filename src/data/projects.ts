@@ -50,6 +50,20 @@ export function getProjects(lang: 'es' | 'en'): Record<string, Project[]> {
         images: ['/fixtri.png'],
       },
       {
+        title: t('proj_dev_2_title'),
+        description: t('proj_dev_2_desc'),
+        featured: 2,
+        tags: [TAGS.REACT, TAGS.TYPESCRIPT, TAGS.ZUSTAND, TAGS.AWS],
+        github: '#',
+        link: 'https://aws-architecture-challenge.vercel.app/',
+        image: '/aws-challenge.webp',
+        images: [
+          '/aws-challenge.webp',
+          '/aws-architecture-challenge-scenario.webp',
+          '/aws-architecture-challenge-iac.webp',
+        ],
+      },
+      {
         title: t('proj_fe_8_title'),
         description: t('proj_fe_8_desc'),
         featured: 3,
@@ -98,7 +112,6 @@ export function getProjects(lang: 'es' | 'en'): Record<string, Project[]> {
       {
         title: t('proj_be_4_title'),
         description: t('proj_be_4_desc'),
-        featured: 2,
         tags: [TAGS.NEXT, TAGS.NESTJS, TAGS.TYPESCRIPT, TAGS.POSTGRES],
         github: 'https://github.com/JosemAVSG/Henry_PF',
         link: 'https://www.youtube.com/watch?v=vSBttwQO62k',
@@ -112,19 +125,6 @@ export function getProjects(lang: 'es' | 'en'): Record<string, Project[]> {
         tags: [TAGS.TERRAFORM, TAGS.AWS, TAGS.IAC],
         github: 'https://github.com/JosemAVSG/terraform-infra',
         image: '/terraform-infra.webp',
-      },
-      {
-        title: t('proj_dev_2_title'),
-        description: t('proj_dev_2_desc'),
-        tags: [TAGS.REACT, TAGS.TYPESCRIPT, TAGS.ZUSTAND, TAGS.AWS],
-        github: '#',
-        link: 'https://aws-architecture-challenge.vercel.app/',
-        image: '/aws-challenge.webp',
-        images: [
-          '/aws-challenge.webp',
-          '/aws-architecture-challenge-scenario.webp',
-          '/aws-architecture-challenge-iac.webp',
-        ],
       },
       {
         title: t('proj_dev_3_title'),
