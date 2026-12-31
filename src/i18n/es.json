@@ -58,23 +58,17 @@
   "proj_fe_1_title": "Dashboard de Inventario",
   "proj_fe_1_desc": "Sistema de gestión de inventario full-stack: cliente en React y Zustand, API REST en Express con MongoDB y documentación Swagger.",
 
-  "proj_fe_2_title": "FS Pizzeria",
-  "proj_fe_2_desc": "Aplicación de menú y pedidos para pizzería con React, TypeScript, Vite, TanStack Query y Supabase.",
-
   "proj_fe_3_title": "Mobile Repair",
   "proj_fe_3_desc": "Aplicación de gestión y reparación de dispositivos móviles con React, TypeScript y Tailwind.",
 
   "proj_fe_4_title": "Dev Coach",
   "proj_fe_4_desc": "Proyecto en equipo (3 personas) para aprender construyendo: genera ideas de proyecto según tu stack y nivel, con guías paso a paso, tareas, pistas y soluciones. Frontend en React, TypeScript, Zustand y TanStack Query; API en Express con Prisma, Zod y PostgreSQL.",
 
-  "proj_fe_5_title": "Crece y Elige",
-  "proj_fe_5_desc": "Guías y comparativas de productos para bebé, hecho 100% en Astro con islas Preact solo donde hay contenido dinámico (comparador lado a lado, filtros). Fichas completas y guías de compra de carritos, sillas de coche, cunas, vigilabebés y tronas.",
+  "proj_fe_8_title": "CuálCompro",
+  "proj_fe_8_desc": "Comparador de productos de tecnología para Colombia: catálogo con filtros, comparación lado a lado, guías de compra y enlaces de afiliado de Mercado Libre. Hecho con Next.js, React y TypeScript, con pruebas automatizadas en Vitest y Testing Library.",
 
-  "proj_fe_6_title": "Fixtra",
-  "proj_fe_6_desc": "SaaS multi-tenant para talleres de reparación de celulares, computadores y consolas: órdenes, seguimiento por QR, técnicos, inventario y facturación. API en Java + Spring Boot con arquitectura hexagonal (puertos y adaptadores) y PostgreSQL, suscripciones con cobro recurrente vía Wompi, frontend en React y landing en Astro animada con GSAP.",
-
-  "proj_fe_7_title": "Hazlo Impreso - Generador de Menú",
-  "proj_fe_7_desc": "Generador de cartas y menús de restaurante en PDF hecho con Next.js: elige plantilla, añade platos, QR opcional y descarga un PDF listo para imprimir.",
+  "proj_fe_6_title": "Fixtri",
+  "proj_fe_6_desc": "SaaS multi-tenant para talleres de reparación de celulares, computadores y consolas: órdenes, seguimiento por QR, técnicos, inventario y facturación. API en Java + Spring Boot con arquitectura hexagonal (puertos y adaptadores) y PostgreSQL, suscripciones con cobro recurrente vía Wompi, frontend en React y landing en Astro animada con GSAP. Desarrollé tanto el frontend como el backend.",
 
   "proj_be_1_title": "API E-commerce",
   "proj_be_1_desc": "API REST de e-commerce con NestJS, TypeORM y PostgreSQL: autenticación JWT, subida de imágenes a Cloudinary y documentación OpenAPI/Swagger.",
@@ -84,7 +78,7 @@
   "proj_be_3_desc": "Backend REST con Java, Spring Boot y autenticación JWT para el sistema de reparación de móviles.",
 
   "proj_be_4_title": "Sistema de Entregables BP Ventures",
-  "proj_be_4_desc": "Sistema de entregables para la consultora BP Ventures: gestión de archivos con jerarquías, facturación y pagos, módulo de empresas y notificaciones. API documentada en OpenAPI/Swagger con CI (GitHub Actions) que la sincroniza con SwaggerHub.",
+  "proj_be_4_desc": "Proyecto en equipo: trabajé en el frontend como líder técnico y también apoyé parte del backend. Sistema de entregables para la consultora BP Ventures: gestión de archivos con jerarquías, facturación y pagos, módulo de empresas y notificaciones. API documentada en OpenAPI/Swagger con CI (GitHub Actions) que la sincroniza con SwaggerHub.",
 
   "proj_dev_1_title": "Infraestructura Terraform",
   "proj_dev_1_desc": "Práctica de Infrastructure as Code con Terraform — ejercicios de básico a avanzado (Terratest), simulando AWS localmente con Floci/LocalStack.",
