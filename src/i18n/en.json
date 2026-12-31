@@ -68,13 +68,10 @@
   "proj_fe_4_desc": "Team project (3 people) to learn by building: generates project ideas tailored to your stack and level, with step-by-step guides, tasks, hints and solutions. React, TypeScript, Zustand and TanStack Query frontend; Express API with Prisma, Zod and PostgreSQL.",
 
   "proj_fe_5_title": "Crece y Elige",
-  "proj_fe_5_desc": "Baby product guides and comparisons, built 100% with Astro and Preact islands only where content is dynamic (side-by-side comparison, filters). Full reviews and buying guides for strollers, car seats, cribs, baby monitors and high chairs.",
+  "proj_fe_5_desc": "Baby product guides and side-by-side comparisons, built with Astro, with Preact islands only where the content is interactive (comparator and filters). Work in progress: scores are still provisional.",
 
-  "proj_fe_6_title": "Fixtra",
-  "proj_fe_6_desc": "Multi-tenant SaaS for phone, computer and console repair shops: work orders, QR tracking, technicians, inventory and invoicing. Java + Spring Boot API with hexagonal architecture (ports and adapters) and PostgreSQL, recurring subscription billing via Wompi, React frontend and an Astro landing animated with GSAP.",
-
-  "proj_fe_7_title": "Hazlo Impreso - Menu Generator",
-  "proj_fe_7_desc": "Restaurant menu and card generator in PDF built with Next.js: choose a template, add dishes, optional QR and download a print-ready PDF.",
+  "proj_fe_6_title": "Fixtri",
+  "proj_fe_6_desc": "Multi-tenant SaaS for phone, computer and console repair shops: work orders, QR tracking, technicians, inventory and invoicing. Java + Spring Boot API with hexagonal architecture (ports and adapters) and PostgreSQL, recurring subscription billing via Wompi, React frontend and an Astro landing animated with GSAP. I built both the frontend and the backend.",
 
   "proj_be_1_title": "E-commerce API",
   "proj_be_1_desc": "E-commerce REST API with NestJS, TypeORM and PostgreSQL: JWT authentication, image uploads to Cloudinary and OpenAPI/Swagger docs.",
@@ -84,7 +81,7 @@
   "proj_be_3_desc": "REST backend with Java, Spring Boot and JWT authentication for the mobile repair system.",
 
   "proj_be_4_title": "BP Ventures Deliverables System",
-  "proj_be_4_desc": "Deliverables system for BP Ventures consultancy: file management with hierarchies, invoicing and payments, companies module and notifications. API documented in OpenAPI/Swagger with CI (GitHub Actions) syncing it to SwaggerHub.",
+  "proj_be_4_desc": "Team project: I worked on the frontend as technical lead and also contributed to part of the backend. Deliverables system for BP Ventures consultancy: file management with hierarchies, invoicing and payments, companies module and notifications. API documented in OpenAPI/Swagger with CI (GitHub Actions) syncing it to SwaggerHub.",
 
   "proj_dev_1_title": "Terraform Infra",
   "proj_dev_1_desc": "Infrastructure as Code practice with Terraform — exercises from basic to advanced (Terratest), simulating AWS locally with Floci/LocalStack.",
