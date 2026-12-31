@@ -58,9 +58,6 @@
   "proj_fe_1_title": "Inventory Dashboard",
   "proj_fe_1_desc": "Full-stack inventory management system: React and Zustand client, Express REST API with MongoDB and Swagger docs.",
 
-  "proj_fe_2_title": "FS Pizzeria",
-  "proj_fe_2_desc": "Pizza menu and ordering app built with React, TypeScript, Vite, TanStack Query and Supabase.",
-
   "proj_fe_3_title": "Mobile Repair",
   "proj_fe_3_desc": "Mobile device repair and management app built with React, TypeScript and Tailwind.",
 

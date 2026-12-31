@@ -68,15 +68,6 @@ export function getProjects(lang: 'es' | 'en'): Record<string, Project[]> {
         images: ['/inventory.webp'],
       },
       {
-        title: t('proj_fe_2_title'),
-        description: t('proj_fe_2_desc'),
-        tags: [TAGS.REACT, TAGS.TAILWIND, TAGS.TYPESCRIPT, TAGS.SUPABASE],
-        github: '#',
-        link: 'https://fs-pizzeria.vercel.app/menu',
-        image: '/fs-pizzeria.png',
-        images: ['/fs-pizzeria.png'],
-      },
-      {
         title: t('proj_fe_4_title'),
         description: t('proj_fe_4_desc'),
         tags: [TAGS.REACT, TAGS.TYPESCRIPT, TAGS.ZUSTAND, TAGS.EXPRESS, TAGS.POSTGRES],

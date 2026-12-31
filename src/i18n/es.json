@@ -58,9 +58,6 @@
   "proj_fe_1_title": "Dashboard de Inventario",
   "proj_fe_1_desc": "Sistema de gestión de inventario full-stack: cliente en React y Zustand, API REST en Express con MongoDB y documentación Swagger.",
 
-  "proj_fe_2_title": "FS Pizzeria",
-  "proj_fe_2_desc": "Aplicación de menú y pedidos para pizzería con React, TypeScript, Vite, TanStack Query y Supabase.",
-
   "proj_fe_3_title": "Mobile Repair",
   "proj_fe_3_desc": "Aplicación de gestión y reparación de dispositivos móviles con React, TypeScript y Tailwind.",
 
